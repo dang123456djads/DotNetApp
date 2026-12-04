@@ -1,0 +1,10 @@
+﻿
+@* Định nghĩa hàm trong tag bên dưới *@
+@functions{
+	public string Hello()
+	{
+		return "<h1>Hello World</h1>";
+	}
+}
+@* Gọi hàm Hello trong thẻ html *@
+@Html.Raw(Hello())

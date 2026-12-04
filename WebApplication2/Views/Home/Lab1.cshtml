@@ -1,0 +1,12 @@
+﻿<!-- Ghi chú của trang html -->
+@* Ghi chú trong razor page *@
+@* Trong file .cshtml có thể ghi được cả code c# lẫn code html. Code c# được viết trong tag bên dưới *@
+@{
+	//ghi chú trên một dòng
+	/* ghi chú trên nhiều dòng */
+	string str = "Hello";
+	int year = 2026;
+	string text = str + " " + year;
+}
+@* Có thể xuất biến ngay vào thẻ html qua ký hiệu sau *@
+<h1>@text</h1>
