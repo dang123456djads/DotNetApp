@@ -424,3 +424,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Nhóm QuanLyKhachSan (Tài liệu 1 – Bước 1)
+bin/
+obj/
+.vs/
+*.user
+*.bak
